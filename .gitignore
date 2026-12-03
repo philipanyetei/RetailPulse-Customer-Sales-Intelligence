@@ -1,0 +1,12 @@
+# Data (raw file is ~95 MB; download it from UCI, see README)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+reports/pipeline_log.txt

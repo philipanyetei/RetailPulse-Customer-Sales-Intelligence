@@ -1,0 +1,123 @@
+{
+  "kpis": {
+    "revenue": 19042323.65,
+    "orders": 39251,
+    "customers": 5839,
+    "aov": 485.1423823596851,
+    "units": 10787317,
+    "products": 4886,
+    "countries": 43
+  },
+  "yoy": {
+    "FY2010": {
+      "revenue": 8153591.91,
+      "customers": 4227.0,
+      "orders": 18052.0,
+      "orders_per_customer": 4.27,
+      "aov": 451.67
+    },
+    "FY2011": {
+      "revenue": 7970582.08,
+      "customers": 4284.0,
+      "orders": 17506.0,
+      "orders_per_customer": 4.09,
+      "aov": 455.31
+    },
+    "change_pct": {
+      "revenue": -2.24,
+      "customers": 1.35,
+      "orders": -3.02,
+      "orders_per_customer": -4.31,
+      "aov": 0.8
+    }
+  },
+  "sep_nov_share_pct": 36.825751640904485,
+  "top20_customer_revenue_share": 76.64635598928592,
+  "segments": {
+    "Champions": {
+      "customers": 827,
+      "customer_share": 14.2,
+      "revenue_share": 52.0
+    },
+    "Loyal": {
+      "customers": 1156,
+      "customer_share": 19.8,
+      "revenue_share": 28.3
+    },
+    "Potential Loyalists": {
+      "customers": 704,
+      "customer_share": 12.1,
+      "revenue_share": 3.7
+    },
+    "New": {
+      "customers": 54,
+      "customer_share": 0.9,
+      "revenue_share": 0.1
+    },
+    "Promising": {
+      "customers": 115,
+      "customer_share": 2.0,
+      "revenue_share": 0.2
+    },
+    "Need Attention": {
+      "customers": 267,
+      "customer_share": 4.6,
+      "revenue_share": 1.8
+    },
+    "About to Sleep": {
+      "customers": 380,
+      "customer_share": 6.5,
+      "revenue_share": 1.2
+    },
+    "At Risk": {
+      "customers": 752,
+      "customer_share": 12.9,
+      "revenue_share": 5.7
+    },
+    "Can't Lose Them": {
+      "customers": 73,
+      "customer_share": 1.3,
+      "revenue_share": 3.0
+    },
+    "Hibernating": {
+      "customers": 1511,
+      "customer_share": 25.9,
+      "revenue_share": 3.9
+    }
+  },
+  "one_time_share": 27.624593252269225,
+  "churned_share": 50.744990580578865,
+  "median_days_between_orders": 57.0,
+  "month1_retention_avg_pct": 20.91646156482504,
+  "at_risk_value_customers": 653,
+  "at_risk_value_revenue": 2119087.51,
+  "abc": {
+    "A": {
+      "products": 1050,
+      "product_share": 21.5,
+      "revenue_share": 80.0
+    },
+    "B": {
+      "products": 1277,
+      "product_share": 26.1,
+      "revenue_share": 15.0
+    },
+    "C": {
+      "products": 2559,
+      "product_share": 52.4,
+      "revenue_share": 5.0
+    }
+  },
+  "top20_product_revenue_share": 78.3573605524766,
+  "seasonal_products": 669,
+  "seasonal_revenue_share_pct": 15.158157179118135,
+  "basket_rules_found": 478,
+  "avg_distinct_products_per_order": 25.055723479465833,
+  "cancellations": {
+    "cancelled_value": 716425.97,
+    "cancel_rate_value_pct": 3.625866938841245,
+    "cancelled_invoices": 7405,
+    "cancel_rate_invoice_pct": 15.871484910836763
+  },
+  "uk_revenue_share_pct": 85.42124091037599
+}

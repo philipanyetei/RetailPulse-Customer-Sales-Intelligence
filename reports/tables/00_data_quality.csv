@@ -1,0 +1,11 @@
+check,rows
+Raw rows,1067371
+After removing exact duplicates,1033036
+Cancellation lines (invoice starts with C),19104
+Bad-debt adjustment lines (invoice starts with A),6
+"Non-product lines (postage, fees, vouchers, manual)",5821
+Lines with no Customer ID,235151
+Sales lines fully reversed by a matching cancellation (removed),6180
+Value of reversed sales lines (GBP),601523
+Clean sales lines,997158
+Clean sales lines with Customer ID,770397

@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#00838f"
+backgroundColor = "#eeeeee"
+secondaryBackgroundColor = "#cdeff3"
+textColor = "#333333"
+font = "Roboto:https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+headingFont = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+dataframeHeaderBackgroundColor = "#00838f"
+dataframeHeaderTextColor = "#ffffff"
+dataframeBorderColor = "#d2eff2"
+chartCategoricalColors = ["#00838f", "#8fd3da", "#00acc1", "#4dd0e1", "#b2e6ec"]
+
+[server]
+headless = true
